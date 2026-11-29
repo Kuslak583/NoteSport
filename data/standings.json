@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-29T17:59:20+01:00",
+  "updated": "2026-11-29T18:47:27+01:00",
   "source": "https://ceskyhokej.cz/competition/standings/14",
   "season": "2026/27",
   "teams": [
@@ -42,37 +42,37 @@
     {
       "rank": 4,
       "team": "HC ŠKODA PLZEŇ",
-      "gp": 23,
+      "gp": 24,
       "w": 7,
-      "otw": 8,
+      "otw": 9,
       "otl": 1,
       "l": 7,
-      "goals": "58:52",
-      "pts": 38,
+      "goals": "62:55",
+      "pts": 40,
       "club_url": "https://ceskyhokej.cz/club/detail/13"
     },
     {
       "rank": 5,
       "team": "BANES Motor České Budějovice",
-      "gp": 22,
-      "w": 11,
+      "gp": 23,
+      "w": 12,
       "otw": 0,
       "otl": 2,
       "l": 9,
-      "goals": "61:62",
-      "pts": 35,
+      "goals": "64:62",
+      "pts": 38,
       "club_url": "https://ceskyhokej.cz/club/detail/10"
     },
     {
       "rank": 6,
       "team": "Mountfield HK, a.s.",
-      "gp": 23,
-      "w": 9,
+      "gp": 24,
+      "w": 10,
       "otw": 2,
       "otl": 3,
       "l": 9,
-      "goals": "62:58",
-      "pts": 34,
+      "goals": "64:58",
+      "pts": 37,
       "club_url": "https://ceskyhokej.cz/club/detail/11"
     },
     {
@@ -89,27 +89,27 @@
     },
     {
       "rank": 8,
-      "team": "BYD Energie Karlovy Vary",
-      "gp": 22,
+      "team": "HC Sparta Praha",
+      "gp": 24,
       "w": 9,
-      "otw": 2,
-      "otl": 1,
+      "otw": 1,
+      "otl": 4,
       "l": 10,
-      "goals": "49:48",
-      "pts": 32,
-      "club_url": "https://ceskyhokej.cz/club/detail/16"
+      "goals": "60:60",
+      "pts": 33,
+      "club_url": "https://ceskyhokej.cz/club/detail/12"
     },
     {
       "rank": 9,
-      "team": "HC Sparta Praha",
+      "team": "BYD Energie Karlovy Vary",
       "gp": 23,
       "w": 9,
-      "otw": 1,
-      "otl": 3,
-      "l": 10,
-      "goals": "57:56",
+      "otw": 2,
+      "otl": 1,
+      "l": 11,
+      "goals": "49:50",
       "pts": 32,
-      "club_url": "https://ceskyhokej.cz/club/detail/12"
+      "club_url": "https://ceskyhokej.cz/club/detail/16"
     },
     {
       "rank": 10,
@@ -126,12 +126,12 @@
     {
       "rank": 11,
       "team": "HC Litvínov",
-      "gp": 23,
+      "gp": 24,
       "w": 7,
       "otw": 3,
       "otl": 1,
-      "l": 12,
-      "goals": "51:65",
+      "l": 13,
+      "goals": "51:67",
       "pts": 28,
       "club_url": "https://ceskyhokej.cz/club/detail/9"
     },
@@ -150,25 +150,25 @@
     {
       "rank": 13,
       "team": "HC VÍTKOVICE RIDERA",
-      "gp": 22,
+      "gp": 23,
       "w": 5,
       "otw": 3,
       "otl": 2,
-      "l": 12,
-      "goals": "50:69",
+      "l": 13,
+      "goals": "50:72",
       "pts": 23,
       "club_url": "https://ceskyhokej.cz/club/detail/7"
     },
     {
       "rank": 14,
       "team": "HC Olomouc",
-      "gp": 23,
-      "w": 4,
+      "gp": 24,
+      "w": 5,
       "otw": 1,
       "otl": 5,
       "l": 13,
-      "goals": "45:73",
-      "pts": 19,
+      "goals": "47:73",
+      "pts": 22,
       "club_url": "https://ceskyhokej.cz/club/detail/5"
     }
   ]
