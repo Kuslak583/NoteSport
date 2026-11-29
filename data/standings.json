@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-29T20:32:38+01:00",
+  "updated": "2026-11-29T20:58:02+01:00",
   "source": "https://ceskyhokej.cz/competition/standings/14",
   "season": "2026/27",
   "teams": [
@@ -30,13 +30,13 @@
     {
       "rank": 3,
       "team": "Rytíři Kladno",
-      "gp": 23,
-      "w": 10,
+      "gp": 24,
+      "w": 11,
       "otw": 4,
       "otl": 4,
       "l": 5,
-      "goals": "69:63",
-      "pts": 42,
+      "goals": "72:65",
+      "pts": 45,
       "club_url": "https://ceskyhokej.cz/club/detail/102"
     },
     {
@@ -114,12 +114,12 @@
     {
       "rank": 10,
       "team": "HC KOMETA BRNO",
-      "gp": 22,
+      "gp": 23,
       "w": 7,
       "otw": 3,
       "otl": 3,
-      "l": 9,
-      "goals": "54:60",
+      "l": 10,
+      "goals": "56:63",
       "pts": 30,
       "club_url": "https://ceskyhokej.cz/club/detail/6"
     },
