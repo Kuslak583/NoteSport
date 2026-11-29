@@ -1,10 +1,22 @@
 {
-  "updated": "2026-11-29T17:07:35+01:00",
+  "updated": "2026-11-29T17:52:18+01:00",
   "source": "https://ceskyhokej.cz/competition/standings/14",
   "season": "2026/27",
   "teams": [
     {
       "rank": 1,
+      "team": "HC DYNAMO PARDUBICE",
+      "gp": 24,
+      "w": 17,
+      "otw": 1,
+      "otl": 1,
+      "l": 5,
+      "goals": "93:55",
+      "pts": 54,
+      "club_url": "https://ceskyhokej.cz/club/detail/2"
+    },
+    {
+      "rank": 2,
       "team": "HC Oceláři Třinec",
       "gp": 24,
       "w": 16,
@@ -14,18 +26,6 @@
       "goals": "89:60",
       "pts": 53,
       "club_url": "https://ceskyhokej.cz/club/detail/1"
-    },
-    {
-      "rank": 2,
-      "team": "HC DYNAMO PARDUBICE",
-      "gp": 23,
-      "w": 16,
-      "otw": 1,
-      "otl": 1,
-      "l": 5,
-      "goals": "90:54",
-      "pts": 51,
-      "club_url": "https://ceskyhokej.cz/club/detail/2"
     },
     {
       "rank": 3,
@@ -78,12 +78,12 @@
     {
       "rank": 7,
       "team": "Bílí Tygři Liberec",
-      "gp": 21,
+      "gp": 22,
       "w": 9,
       "otw": 1,
       "otl": 4,
-      "l": 7,
-      "goals": "63:57",
+      "l": 8,
+      "goals": "64:60",
       "pts": 33,
       "club_url": "https://ceskyhokej.cz/club/detail/15"
     },
