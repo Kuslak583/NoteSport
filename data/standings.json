@@ -1,17 +1,17 @@
 {
-  "updated": "2026-11-29T16:14:53+01:00",
+  "updated": "2026-11-29T16:49:47+01:00",
   "source": "https://ceskyhokej.cz/competition/standings/14",
   "season": "2026/27",
   "teams": [
     {
       "rank": 1,
       "team": "HC Oceláři Třinec",
-      "gp": 23,
+      "gp": 24,
       "w": 16,
       "otw": 2,
       "otl": 1,
-      "l": 4,
-      "goals": "89:57",
+      "l": 5,
+      "goals": "89:60",
       "pts": 53,
       "club_url": "https://ceskyhokej.cz/club/detail/1"
     },
@@ -105,10 +105,10 @@
       "gp": 23,
       "w": 9,
       "otw": 1,
-      "otl": 2,
-      "l": 11,
+      "otl": 3,
+      "l": 10,
       "goals": "57:56",
-      "pts": 31,
+      "pts": 32,
       "club_url": "https://ceskyhokej.cz/club/detail/12"
     },
     {
@@ -137,27 +137,27 @@
     },
     {
       "rank": 12,
-      "team": "HC VÍTKOVICE RIDERA",
-      "gp": 22,
-      "w": 6,
-      "otw": 2,
-      "otl": 2,
-      "l": 12,
-      "goals": "50:69",
-      "pts": 24,
-      "club_url": "https://ceskyhokej.cz/club/detail/7"
-    },
-    {
-      "rank": 13,
       "team": "BK Mladá Boleslav",
-      "gp": 23,
-      "w": 6,
+      "gp": 24,
+      "w": 7,
       "otw": 2,
       "otl": 2,
       "l": 13,
-      "goals": "49:73",
-      "pts": 24,
+      "goals": "52:73",
+      "pts": 27,
       "club_url": "https://ceskyhokej.cz/club/detail/14"
+    },
+    {
+      "rank": 13,
+      "team": "HC VÍTKOVICE RIDERA",
+      "gp": 22,
+      "w": 5,
+      "otw": 3,
+      "otl": 2,
+      "l": 12,
+      "goals": "50:69",
+      "pts": 23,
+      "club_url": "https://ceskyhokej.cz/club/detail/7"
     },
     {
       "rank": 14,
