@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-02T20:05:24+01:00",
+  "updated": "2026-12-02T20:58:13+01:00",
   "source": "https://ceskyhokej.cz/competition/standings/14",
   "season": "2026/27",
   "teams": [
@@ -78,13 +78,13 @@
     {
       "rank": 7,
       "team": "Bílí Tygři Liberec",
-      "gp": 22,
-      "w": 9,
+      "gp": 23,
+      "w": 10,
       "otw": 1,
       "otl": 4,
       "l": 8,
-      "goals": "64:60",
-      "pts": 33,
+      "goals": "70:63",
+      "pts": 36,
       "club_url": "https://ceskyhokej.cz/club/detail/15"
     },
     {
@@ -150,12 +150,12 @@
     {
       "rank": 13,
       "team": "HC VÍTKOVICE RIDERA",
-      "gp": 23,
+      "gp": 24,
       "w": 5,
       "otw": 3,
       "otl": 2,
-      "l": 13,
-      "goals": "50:72",
+      "l": 14,
+      "goals": "53:78",
       "pts": 23,
       "club_url": "https://ceskyhokej.cz/club/detail/7"
     },
