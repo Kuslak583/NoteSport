@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-02T20:58:14+01:00",
+  "updated": "2026-12-02T21:36:10+01:00",
   "source": "https://www.czehockey.cz/competition/games/14",
   "season": "2026/27",
   "games": [
@@ -2649,9 +2649,9 @@
       "time": "17:30",
       "home": "HC VÍTKOVICE RIDERA",
       "away": "Bílí Tygři Liberec",
-      "home_score": null,
-      "away_score": null,
-      "state": "upcoming",
+      "home_score": 3,
+      "away_score": 6,
+      "state": "played",
       "extra_time": "",
       "period": "",
       "clock": "",
