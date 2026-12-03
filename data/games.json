@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-03T19:03:02+01:00",
+  "updated": "2026-12-03T20:29:05+01:00",
   "source": "https://www.czehockey.cz/competition/games/14",
   "season": "2026/27",
   "games": [
@@ -2665,9 +2665,9 @@
       "time": "17:00",
       "home": "HC Oceláři Třinec",
       "away": "HC Sparta Praha",
-      "home_score": null,
-      "away_score": null,
-      "state": "upcoming",
+      "home_score": 3,
+      "away_score": 4,
+      "state": "unknown",
       "extra_time": "",
       "period": "",
       "clock": "",
