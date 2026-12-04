@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-04T18:38:00+01:00",
+  "updated": "2026-12-04T20:10:55+01:00",
   "source": "https://www.hokej.cz/rss/vse",
   "articles": [
     {
@@ -184,6 +184,14 @@
       "description": "Po čtvrteční divočině Motoru se Spartou (4:6) a polední bitvě Karlových Varů s Vítkovicemi (3:2) pokračovala večer Tipsport extraliga zbylými pěti zápasy 20. kola. Uspěly Pardubice, Kladno, Brno, Litvínov, jenž si vyšlápl na lídra z Třince, a poslední Olomouc – ta už má stejně bodů jako třináctí Ostravané.",
       "published": "Fri, 20 Nov 2026 19:44:00 +0100",
       "image": "https://www.hokej.cz/files/images/368/lit-radost-20-26.jpg",
+      "source": "Hokej.cz"
+    },
+    {
+      "title": "Trápení Vítkovic pokračuje! Plzeň na ně vyzrála už poosmé za sebou",
+      "url": "https://www.hokej.cz/trapeni-vitkovic-pokracuje-plzen-na-ne-vyzrala-uz-poosme-za-sebou/5099739",
+      "description": "(AKTUALIZUJEME) Po čtvrtečním taháku, ve kterém Sparta vyloupila Třinec, pokračovala Tipsport extraliga zbývajícími šesti duely 25. kola. Dohráno už je v Ostravě, Vítkovice tam podlehly Plzni 2:3 po samostatných nájezdech.",
+      "published": "Fri, 04 Dec 2026 20:01:00 +0100",
+      "image": "https://www.hokej.cz/files/images/368/vit-plz-25-2026.jpg",
       "source": "Hokej.cz"
     }
   ]
