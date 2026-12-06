@@ -1,18 +1,18 @@
 {
-  "updated": "2026-12-06T17:21:27+01:00",
+  "updated": "2026-12-06T17:53:09+01:00",
   "source": "https://ceskyhokej.cz/competition/standings/14",
   "season": "2026/27",
   "teams": [
     {
       "rank": 1,
       "team": "HC DYNAMO PARDUBICE",
-      "gp": 25,
-      "w": 17,
+      "gp": 26,
+      "w": 18,
       "otw": 2,
       "otl": 1,
       "l": 5,
-      "goals": "97:58",
-      "pts": 56,
+      "goals": "100:59",
+      "pts": 59,
       "club_url": "https://ceskyhokej.cz/club/detail/2"
     },
     {
@@ -30,12 +30,12 @@
     {
       "rank": 3,
       "team": "Rytíři Kladno",
-      "gp": 25,
+      "gp": 26,
       "w": 11,
       "otw": 4,
       "otl": 4,
-      "l": 6,
-      "goals": "73:67",
+      "l": 7,
+      "goals": "74:70",
       "pts": 45,
       "club_url": "https://ceskyhokej.cz/club/detail/102"
     },
