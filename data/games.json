@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-06T21:54:41+01:00",
+  "updated": "2026-12-06T22:22:26+01:00",
   "source": "https://www.czehockey.cz/competition/games/14",
   "season": "2026/27",
   "games": [
@@ -2875,7 +2875,7 @@
       "away": "HC Litvínov",
       "home_score": 1,
       "away_score": 2,
-      "state": "unknown",
+      "state": "played",
       "extra_time": "",
       "period": "",
       "clock": "",
