@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-06T18:51:09+01:00",
+  "updated": "2026-12-06T19:04:39+01:00",
   "source": "https://ceskyhokej.cz/competition/standings/14",
   "season": "2026/27",
   "teams": [
@@ -125,6 +125,18 @@
     },
     {
       "rank": 11,
+      "team": "BK Mladá Boleslav",
+      "gp": 26,
+      "w": 7,
+      "otw": 2,
+      "otl": 4,
+      "l": 13,
+      "goals": "57:80",
+      "pts": 29,
+      "club_url": "https://ceskyhokej.cz/club/detail/14"
+    },
+    {
+      "rank": 12,
       "team": "HC Litvínov",
       "gp": 25,
       "w": 7,
@@ -136,19 +148,19 @@
       "club_url": "https://ceskyhokej.cz/club/detail/9"
     },
     {
-      "rank": 12,
-      "team": "BK Mladá Boleslav",
-      "gp": 25,
-      "w": 7,
+      "rank": 13,
+      "team": "HC Olomouc",
+      "gp": 26,
+      "w": 5,
       "otw": 2,
-      "otl": 3,
+      "otl": 6,
       "l": 13,
-      "goals": "53:75",
-      "pts": 28,
-      "club_url": "https://ceskyhokej.cz/club/detail/14"
+      "goals": "55:81",
+      "pts": 25,
+      "club_url": "https://ceskyhokej.cz/club/detail/5"
     },
     {
-      "rank": 13,
+      "rank": 14,
       "team": "HC VÍTKOVICE RIDERA",
       "gp": 25,
       "w": 5,
@@ -158,18 +170,6 @@
       "goals": "55:81",
       "pts": 24,
       "club_url": "https://ceskyhokej.cz/club/detail/7"
-    },
-    {
-      "rank": 14,
-      "team": "HC Olomouc",
-      "gp": 25,
-      "w": 5,
-      "otw": 1,
-      "otl": 6,
-      "l": 13,
-      "goals": "50:77",
-      "pts": 23,
-      "club_url": "https://ceskyhokej.cz/club/detail/5"
     }
   ]
 }
