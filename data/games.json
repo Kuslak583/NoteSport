@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-08T20:27:01+01:00",
+  "updated": "2026-12-08T20:36:47+01:00",
   "source": "https://www.czehockey.cz/competition/games/14",
   "season": "2026/27",
   "games": [
@@ -2889,9 +2889,9 @@
       "time": "17:00",
       "home": "BYD Energie Karlovy Vary",
       "away": "HC VÍTKOVICE RIDERA",
-      "home_score": null,
-      "away_score": null,
-      "state": "upcoming",
+      "home_score": 4,
+      "away_score": 1,
+      "state": "unknown",
       "extra_time": "",
       "period": "",
       "clock": "",
