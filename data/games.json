@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16T22:20:24+01:00",
+  "updated": "2026-12-16T22:37:04+01:00",
   "source": "https://www.czehockey.cz/competition/games/14",
   "season": "2026/27",
   "games": [
@@ -2907,7 +2907,7 @@
       "away": "BANES Motor České Budějovice",
       "home_score": 7,
       "away_score": 0,
-      "state": "unknown",
+      "state": "played",
       "extra_time": "",
       "period": "",
       "clock": "",
