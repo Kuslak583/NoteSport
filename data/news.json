@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17T21:42:48+01:00",
+  "updated": "2026-12-17T22:42:50+01:00",
   "source": "https://www.hokej.cz/rss/vse",
   "articles": [
     {
@@ -168,6 +168,14 @@
       "description": "Celý den fůra speciálního obsahu k oblíbenému klubu a... Večer ještě domácí šlágr se Spartou. Vyšlo to hezky, že? Příznivci českobudějovického Motoru si ve čtvrtek na webu Hokej.cz přijdou na své.",
       "published": "Thu, 19 Nov 2026 08:00:47 +0100",
       "image": "https://www.hokej.cz/files/images/368/215motormotor.jpg",
+      "source": "Hokej.cz"
+    },
+    {
+      "title": "Tohle byl váš den, HC Škoda Plzeň!",
+      "url": "https://www.hokej.cz/tohle-byl-vas-den-hc-skoda-plzen-4/5100023",
+      "description": "Rovné dva týdny předtím, než se změní letopočet, vyšel koloběh našeho seriálu na západočeskou Plzeň. Textově, číselně, ale i obrazově jsme tedy ve čtvrtek rozpitvali indiány.",
+      "published": "Thu, 17 Dec 2026 22:00:11 +0100",
+      "image": "https://www.hokej.cz/files/images/368/plzen-den7263823.jpg",
       "source": "Hokej.cz"
     },
     {
