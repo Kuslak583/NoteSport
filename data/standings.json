@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17T20:43:26+01:00",
+  "updated": "2026-12-17T20:59:14+01:00",
   "source": "https://ceskyhokej.cz/competition/standings/14",
   "season": "2026/27",
   "teams": [
@@ -18,12 +18,12 @@
     {
       "rank": 2,
       "team": "HC Oceláři Třinec",
-      "gp": 26,
+      "gp": 27,
       "w": 17,
       "otw": 2,
       "otl": 1,
-      "l": 6,
-      "goals": "95:65",
+      "l": 7,
+      "goals": "95:69",
       "pts": 56,
       "club_url": "https://ceskyhokej.cz/club/detail/1"
     },
@@ -77,6 +77,18 @@
     },
     {
       "rank": 7,
+      "team": "BYD Energie Karlovy Vary",
+      "gp": 27,
+      "w": 12,
+      "otw": 2,
+      "otl": 1,
+      "l": 12,
+      "goals": "63:56",
+      "pts": 41,
+      "club_url": "https://ceskyhokej.cz/club/detail/16"
+    },
+    {
+      "rank": 8,
       "team": "BANES Motor České Budějovice",
       "gp": 26,
       "w": 13,
@@ -86,18 +98,6 @@
       "goals": "67:73",
       "pts": 41,
       "club_url": "https://ceskyhokej.cz/club/detail/10"
-    },
-    {
-      "rank": 8,
-      "team": "BYD Energie Karlovy Vary",
-      "gp": 26,
-      "w": 11,
-      "otw": 2,
-      "otl": 1,
-      "l": 12,
-      "goals": "59:56",
-      "pts": 38,
-      "club_url": "https://ceskyhokej.cz/club/detail/16"
     },
     {
       "rank": 9,
