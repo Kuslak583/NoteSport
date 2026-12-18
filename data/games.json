@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18T21:58:17+01:00",
+  "updated": "2026-12-18T22:30:44+01:00",
   "source": "https://www.czehockey.cz/competition/games/14",
   "season": "2026/27",
   "games": [
@@ -2987,7 +2987,7 @@
       "away": "Mountfield HK, a.s.",
       "home_score": 2,
       "away_score": 1,
-      "state": "unknown",
+      "state": "played",
       "extra_time": "",
       "period": "",
       "clock": "",
@@ -3003,7 +3003,7 @@
       "away": "HC Sparta Praha",
       "home_score": 3,
       "away_score": 4,
-      "state": "unknown",
+      "state": "played",
       "extra_time": "",
       "period": "",
       "clock": "",
@@ -3019,7 +3019,7 @@
       "away": "HC Litvínov",
       "home_score": 3,
       "away_score": 2,
-      "state": "unknown",
+      "state": "played",
       "extra_time": "P",
       "period": "",
       "clock": "",
