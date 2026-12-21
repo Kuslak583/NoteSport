@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-21T20:46:56+01:00",
+  "updated": "2026-12-22T00:36:37+01:00",
   "source": "https://www.czehockey.cz/competition/games/14",
   "season": "2026/27",
   "games": [
@@ -3145,9 +3145,9 @@
       "time": "17:00",
       "home": "HC Oceláři Třinec",
       "away": "HC ŠKODA PLZEŇ",
-      "home_score": null,
-      "away_score": null,
-      "state": "upcoming",
+      "home_score": 5,
+      "away_score": 2,
+      "state": "played",
       "extra_time": "",
       "period": "",
       "clock": "",
