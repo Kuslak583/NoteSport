@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-26T23:51:34+01:00",
+  "updated": "2026-12-27T00:05:51+01:00",
   "source": "https://www.czehockey.cz/competition/games/14",
   "season": "2026/27",
   "games": [
@@ -3339,7 +3339,7 @@
       "away": "HC KOMETA BRNO",
       "home_score": 1,
       "away_score": 2,
-      "state": "unknown",
+      "state": "played",
       "extra_time": "",
       "period": "",
       "clock": "",
@@ -3355,7 +3355,7 @@
       "away": "HC VÍTKOVICE RIDERA",
       "home_score": 3,
       "away_score": 5,
-      "state": "unknown",
+      "state": "played",
       "extra_time": "",
       "period": "",
       "clock": "",
